@@ -1,54 +1,499 @@
 [
   {
-    "name": "Example Parent",
+    "name": "Overworld",
+    "access_rules":[],
     "children": [
       {
-        "name": "Example Location 1",
-        "access_rules": [
-          //read as: progressive_2 or toggle
-          "progressive_2",
-          "toggle"
-        ],
-        "sections": [
+        "name": "Sanctum",
+        "access_rules":[],
+        "children": [
           {
-            "name": "Example Section 1",
-            "item_count": 1
+            "name": "Angela Flux",
+            "access_rules":[],
+            "chest_unopened_img": "/images/items/Quest.png",
+            "sections": [
+              {
+                "name": "A Warm Welcome",
+                "access_rules":[]
+              },
+              {
+                "name": "Communing Catacombs",
+                "access_rules":[]
+              },
+              {
+                "name": "Diva Must Die",
+                "access_rules":[]
+              },
+              {
+                "name": "The Keep Within",
+                "access_rules":[]
+              },
+              {
+                "name": "Tethering Grove",
+                "access_rules":[]
+              },
+              {
+                "name": "The Glyphik Booklet",
+                "access_rules":[]
+              },
+              {
+                "name": "Cleaning Terrace",
+                "access_rules":[]
+              },
+              {
+                "name": "Ancient Beings",
+                "access_rules":[]
+              },
+              {
+                "name": "Wicked Wizboars",
+                "access_rules":[]
+              },
+              {
+                "name": "Spiraling In The Grove",
+                "access_rules":[]
+              },
+              {
+                "name": "Hell In The Grove",
+                "access_rules":[]
+              },
+              {
+                "name": "Nulversa Magica",
+                "access_rules":[]
+              },
+              {
+                "name": "Cold Shoulder",
+                "access_rules":[]
+              },
+              {
+                "name": "Mastery of Mind",
+                "access_rules":[]
+              },
+              {
+                "name": "Blossom of Life",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 175,
+              "y": 280
+              }
+            ]
           },
           {
-            "name": "Example Section 2",
-            "item_count": 3
-          }
-        ],
-        "map_locations": [
-          {
-            "map": "map1",
-            "x": 1750,
-            "y": 700
+            "name": "Sally",
+            "access_rules":[],
+            "sections": [
+              {
+                "name": "Ghostly Goods",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Mekspear",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Wizwand",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Vile Blade",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Golem Chestpiece",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Ragespear",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Monolith Chestpiece",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Firebreath Blade",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' a Follycannon",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Summore' Spectral Powder!",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' More Mekspears",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' More Wizwands",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' More Vile Blades",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Summore' Golem Chestpieces",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' More Ragespears",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Summore' Monolith Chestpieces",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Summore' Firebreath Blades",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Makin' More Follycannons",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Focusin' in",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Mastery of Dexterity",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Whatta' Rush!",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 1",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 2",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 3",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 4",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 5",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 240,
+              "y": 240
+              }
+            ]
           },
           {
-            "map": "map2",
-            "x": 1000,
-            "y": 500
+            "name": "Trip",
+            "access_rules":[],
+            "sections": [
+              {
+                "name": "Shop Item 1",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 2",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 3",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 4",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 5",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 230,
+              "y": 360
+              }
+            ]
+          },
+          {
+            "name": "Skrit",
+            "access_rules":[],
+            "sections": [
+              {
+                "name": "Shop Item 1",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 2",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 3",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 4",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 5",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 275,
+              "y": 250
+              }
+            ]
+          },
+          {
+            "name": "Torta",
+            "access_rules":[],
+            "sections": [
+              {
+                "name": "Fishing Rod",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 1",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 2",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 3",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 4",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 5",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 340,
+              "y": 190
+              }
+            ]
+          },
+          {
+            "name": "Ruka",
+            "access_rules":[],
+            "sections": [
+              {
+                "name": "Dense Ingots",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Amberite Ingots",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Sapphite Ingots",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 1",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 2",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 3",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 4",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 5",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 200,
+              "y": 395
+              }
+            ]
+          },
+          {
+            "name": "Enok",
+            "access_rules":[],
+            "sections": [
+              {
+                "name": "Finding Ammagon",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "The Colossus",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Night Spirits",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Ridding Slimes",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Huntin' Hogs",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Purging the Grove",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Cleansing the Grove",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Call of Fury",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Mastery of Strength",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Beckoning Foes",
+                "chest_unopened_img": "/images/items/Quest.png",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 100,
+              "y": 400
+              }
+            ]
           }
         ]
       },
       {
-        "name": "Example Location 2",
-        "access_rules": [
-          //read as: progressive_toggle_2 and has more than 4 consumable
-          "progressive_toggle_2, $has_more_then_n_consumable|4"
-        ],
+        "name": "Outer Sanctum",
+        "access_rules":[],
         "sections": [
           {
-            "name": "Example Section 1",
-            "item_count": 1
+            "name": "Outer Sanctum Portal"
           }
         ],
         "map_locations": [
           {
-            "map": "map1",
-            "x": 1500,
-            "y": 400
+          "map": "overworld",
+          "shape": "diamond",
+          "x": 1255,
+          "y": 1070
           }
         ]
       }

@@ -1,15 +1,21 @@
 [
   //more info: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#maps
   {
-    "name": "map1",
+    "name": "overworld",
     "location_size": 48,
-    "location_border_thickness": 4,
-    "img": "images/maps/map.png"
+    "location_border_thickness": 6,
+    "img": "images/maps/Worldmap.png"
   },
   {
-    "name": "map2",
+    "name": "sanctum",
+    "location_size": 8,
+    "location_border_thickness": 2,
+    "img": "images/maps/Sanctum_Map.png"
+  },
+  {
+    "name": "archwoodPass",
     "location_size": 48,
     "location_border_thickness": 4,
-    "img": "images/maps/map_2.png"
+    "img": "images/maps/Arcwood_Pass_Map.png"
   }
 ]

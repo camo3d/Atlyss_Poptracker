@@ -1,56 +1,3538 @@
 [
-  //more info: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#items
-  {
-    "name": "Toggle",
-    "type": "toggle",
-    "img": "images/items/toggle.png",
-    "codes": "toggle"
-  },
-  {
-    "name": "Progressive",
-    "type": "progressive",
-    "allow_disabled": true,
-    "initial_stage_idx": 0,
-    "stages": [
-      {
-        "img": "images/items/progressive.png",
-        "codes": "progressive",
-        "inherit_codes": false
-      },
-      {
-        "img": "images/items/progressive_2.png",
-        "codes": "progressive_2",
-        "inherit_codes": false
-      }
-    ]
-  },
-  {
-    "name": "Consumable",
-    "type": "consumable",
-    "img": "images/items/consumable.png",
-    "max_quantity": 8,
-    "increment": 1,
-    "decrement": 1,
-    "initial_quantity": 1,
-    "overlay_background": "#000000",
-    "overlay_font_size": 8,
-    "codes": "consumable"
-  },
-  {
-    "name": "Progressive Toggle",
-    "type": "progressive_toggle",
-    "initial_stage_idx": 0,
-    "stages": [
-      {
-        "img": "images/items/progressive.png",
-        "codes": "progressive_toggle",
-        "inherit_codes": false
-      },
-      {
-        "img": "images/items/progressive_2.png",
-        "codes": "progressive_toggle_2",
-        "inherit_codes": false
-      }
-    ]
-  }
+    {
+        "name": "monolithgem",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "monolithgem"
+    },
+    {
+        "name": "berserkerchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "berserkerchestpiece"
+    },
+    {
+        "name": "wizboarhead",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wizboarhead"
+    },
+    {
+        "name": "leatherbritches",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "leatherbritches"
+    },
+    {
+        "name": "mekwardrape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mekwardrape"
+    },
+    {
+        "name": "mithrilchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilchestpiece"
+    },
+    {
+        "name": "densekatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "densekatars"
+    },
+    {
+        "name": "geistlordcrown",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistlordcrown"
+    },
+    {
+        "name": "poachercloth",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "poachercloth"
+    },
+    {
+        "name": "progressivefighterweapon",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivefighterweapon"
+    },
+    {
+        "name": "cryptsingechest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptsingechest"
+    },
+    {
+        "name": "nulrokmace",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nulrokmace"
+    },
+    {
+        "name": "sanctumcatacombslvl3portal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sanctumcatacombslvl3portal"
+    },
+    {
+        "name": "sinnerbardiche",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sinnerbardiche"
+    },
+    {
+        "name": "densemace",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "densemace"
+    },
+    {
+        "name": "reapsowgarb",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "reapsowgarb"
+    },
+    {
+        "name": "magilordboots",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magilordboots"
+    },
+    {
+        "name": "nulrokspear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nulrokspear"
+    },
+    {
+        "name": "chainmailleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "chainmailleggings"
+    },
+    {
+        "name": "agilitystone",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "agilitystone"
+    },
+    {
+        "name": "mithrilhalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilhalo"
+    },
+    {
+        "name": "witchwizardrobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "witchwizardrobe"
+    },
+    {
+        "name": "ironsword",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironsword"
+    },
+    {
+        "name": "progressiveanytrinket",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressiveanytrinket"
+    },
+    {
+        "name": "soulpearl",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "soulpearl"
+    },
+    {
+        "name": "fuguefallpants",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fuguefallpants"
+    },
+    {
+        "name": "agilityvialpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "agilityvialpack"
+    },
+    {
+        "name": "roudonchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "roudonchestpiece"
+    },
+    {
+        "name": "sapphitemindhat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphitemindhat"
+    },
+    {
+        "name": "fierblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fierblade"
+    },
+    {
+        "name": "coldgeistblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coldgeistblade"
+    },
+    {
+        "name": "spookyhat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "spookyhat"
+    },
+    {
+        "name": "frostbiteclaws",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "frostbiteclaws"
+    },
+    {
+        "name": "sanctumcatacombslvl1portal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sanctumcatacombslvl1portal"
+    },
+    {
+        "name": "raggedshirt",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "raggedshirt"
+    },
+    {
+        "name": "deathknightgauntlet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "deathknightgauntlet"
+    },
+    {
+        "name": "glyphikbooklet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "glyphikbooklet"
+    },
+    {
+        "name": "ambersquirering",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ambersquirering"
+    },
+    {
+        "name": "bonefish",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bonefish"
+    },
+    {
+        "name": "sapphitebell",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphitebell"
+    },
+    {
+        "name": "amberitehelm",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberitehelm"
+    },
+    {
+        "name": "fendergarb",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fendergarb"
+    },
+    {
+        "name": "vampiricleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vampiricleggings"
+    },
+    {
+        "name": "executionervestment",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "executionervestment"
+    },
+    {
+        "name": "crescentgrovelvl2portal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crescentgrovelvl2portal"
+    },
+    {
+        "name": "vampiriccoat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vampiriccoat"
+    },
+    {
+        "name": "rustwearyshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rustwearyshield"
+    },
+    {
+        "name": "blueversacape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "blueversacape"
+    },
+    {
+        "name": "deathwardcape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "deathwardcape"
+    },
+    {
+        "name": "hellsludgecore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "hellsludgecore"
+    },
+    {
+        "name": "leathertop",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "leathertop"
+    },
+    {
+        "name": "magiclovepack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magiclovepack"
+    },
+    {
+        "name": "galemuchroomcap",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "galemuchroomcap"
+    },
+    {
+        "name": "spectralpowderpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "spectralpowderpack"
+    },
+    {
+        "name": "ragecirclet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ragecirclet"
+    },
+    {
+        "name": "nethercrypthalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nethercrypthalo"
+    },
+    {
+        "name": "amberitewarstar",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberitewarstar"
+    },
+    {
+        "name": "cursednote",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cursednote"
+    },
+    {
+        "name": "colossustone",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "colossustone"
+    },
+    {
+        "name": "flametribespear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "flametribespear"
+    },
+    {
+        "name": "progressivemysticchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivemysticchestpiece"
+    },
+    {
+        "name": "magileafpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magileafpack"
+    },
+    {
+        "name": "bunpotpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bunpotpack"
+    },
+    {
+        "name": "studentsring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "studentsring"
+    },
+    {
+        "name": "nojitalisman",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nojitalisman"
+    },
+    {
+        "name": "densespear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "densespear"
+    },
+    {
+        "name": "coldgeistbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coldgeistbow"
+    },
+    {
+        "name": "darkclothpants",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "darkclothpants"
+    },
+    {
+        "name": "newfoldhalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "newfoldhalo"
+    },
+    {
+        "name": "monolithcore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "monolithcore"
+    },
+    {
+        "name": "ironbarksword",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironbarksword"
+    },
+    {
+        "name": "troddtunic",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "troddtunic"
+    },
+    {
+        "name": "ironbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironbow"
+    },
+    {
+        "name": "progressiveanychestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressiveanychestpiece"
+    },
+    {
+        "name": "leathencap",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "leathencap"
+    },
+    {
+        "name": "tomeofgreaterexperience",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tomeofgreaterexperience"
+    },
+    {
+        "name": "progressiveanyweapon",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressiveanyweapon"
+    },
+    {
+        "name": "dolkinsaxe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dolkinsaxe"
+    },
+    {
+        "name": "petrifiedbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "petrifiedbow"
+    },
+    {
+        "name": "arcwoodpassportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "arcwoodpassportal"
+    },
+    {
+        "name": "magitekburstgun",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magitekburstgun"
+    },
+    {
+        "name": "sapphitespear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphitespear"
+    },
+    {
+        "name": "cryptsingehalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptsingehalo"
+    },
+    {
+        "name": "redminchroomcap",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "redminchroomcap"
+    },
+    {
+        "name": "voutantennae",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "voutantennae"
+    },
+    {
+        "name": "berserkerleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "berserkerleggings"
+    },
+    {
+        "name": "forlorncloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "forlorncloak"
+    },
+    {
+        "name": "rageboarspear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rageboarspear"
+    },
+    {
+        "name": "magilordoveralls",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magilordoveralls"
+    },
+    {
+        "name": "denseleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "denseleggings"
+    },
+    {
+        "name": "sapphiteshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphiteshield"
+    },
+    {
+        "name": "journeymanleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "journeymanleggings"
+    },
+    {
+        "name": "fisheroveralls",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fisheroveralls"
+    },
+    {
+        "name": "cryptblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptblade"
+    },
+    {
+        "name": "bunhostleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bunhostleggings"
+    },
+    {
+        "name": "demigolemgem",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "demigolemgem"
+    },
+    {
+        "name": "slimeears",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimeears"
+    },
+    {
+        "name": "voalstarkwand",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "voalstarkwand"
+    },
+    {
+        "name": "mithrilkatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilkatars"
+    },
+    {
+        "name": "geistlordring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistlordring"
+    },
+    {
+        "name": "orefinderhat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orefinderhat"
+    },
+    {
+        "name": "quakepummeler",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "quakepummeler"
+    },
+    {
+        "name": "mithrilcluster",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilcluster"
+    },
+    {
+        "name": "demigolemcore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "demigolemcore"
+    },
+    {
+        "name": "emerockhalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "emerockhalo"
+    },
+    {
+        "name": "focuscirclet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "focuscirclet"
+    },
+    {
+        "name": "blueminchroomcap",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "blueminchroomcap"
+    },
+    {
+        "name": "nethercryptbauble",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nethercryptbauble"
+    },
+    {
+        "name": "sugshrimp",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sugshrimp"
+    },
+    {
+        "name": "windgolemcloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "windgolemcloak"
+    },
+    {
+        "name": "nutsotop",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nutsotop"
+    },
+    {
+        "name": "jadewailtrousers",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "jadewailtrousers"
+    },
+    {
+        "name": "mithrilbell",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilbell"
+    },
+    {
+        "name": "ironhalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironhalo"
+    },
+    {
+        "name": "slimedivabaton",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimedivabaton"
+    },
+    {
+        "name": "nutsopants",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nutsopants"
+    },
+    {
+        "name": "orefinder",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orefinder"
+    },
+    {
+        "name": "fluxstone",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fluxstone"
+    },
+    {
+        "name": "sapphiteleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphiteleggings"
+    },
+    {
+        "name": "coldgeistpunisher",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coldgeistpunisher"
+    },
+    {
+        "name": "squangfish",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "squangfish"
+    },
+    {
+        "name": "warriorleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warriorleggings"
+    },
+    {
+        "name": "druidichalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "druidichalo"
+    },
+    {
+        "name": "ringofambition",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ringofambition"
+    },
+    {
+        "name": "wizboarscepter",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wizboarscepter"
+    },
+    {
+        "name": "amberiteingot",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberiteingot"
+    },
+    {
+        "name": "emerockchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "emerockchestpiece"
+    },
+    {
+        "name": "necromarrow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "necromarrow"
+    },
+    {
+        "name": "slitherwraithring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slitherwraithring"
+    },
+    {
+        "name": "kingbreastplate",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "kingbreastplate"
+    },
+    {
+        "name": "gemveilbreastplate",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gemveilbreastplate"
+    },
+    {
+        "name": "eschekgreaves",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "eschekgreaves"
+    },
+    {
+        "name": "initiatespectacles",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "initiatespectacles"
+    },
+    {
+        "name": "deathgelshivs",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "deathgelshivs"
+    },
+    {
+        "name": "densehammer",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "densehammer"
+    },
+    {
+        "name": "voutwing",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "voutwing"
+    },
+    {
+        "name": "aerotop",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "aerotop"
+    },
+    {
+        "name": "festivehat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "festivehat"
+    },
+    {
+        "name": "golemchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "golemchestpiece"
+    },
+    {
+        "name": "rudeblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rudeblade"
+    },
+    {
+        "name": "outersanctumportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "outersanctumportal"
+    },
+    {
+        "name": "spookygarment",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "spookygarment"
+    },
+    {
+        "name": "serratedlongbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "serratedlongbow"
+    },
+    {
+        "name": "slimecore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimecore"
+    },
+    {
+        "name": "sashleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sashleggings"
+    },
+    {
+        "name": "serratedblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "serratedblade"
+    },
+    {
+        "name": "mithrilhalberd",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilhalberd"
+    },
+    {
+        "name": "regenpotionpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "regenpotionpack"
+    },
+    {
+        "name": "densehelm",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "densehelm"
+    },
+    {
+        "name": "boomboargear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "boomboargear"
+    },
+    {
+        "name": "ruggrokvest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ruggrokvest"
+    },
+    {
+        "name": "ironscepter",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironscepter"
+    },
+    {
+        "name": "angelastear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "angelastear"
+    },
+    {
+        "name": "coppercluster",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coppercluster"
+    },
+    {
+        "name": "cryptsingehalberd",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptsingehalberd"
+    },
+    {
+        "name": "coldgeistfrostcaller",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coldgeistfrostcaller"
+    },
+    {
+        "name": "amberiteshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberiteshield"
+    },
+    {
+        "name": "boomboarpouch",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "boomboarpouch"
+    },
+    {
+        "name": "geistcollar",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistcollar"
+    },
+    {
+        "name": "earthcorebadge",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "earthcorebadge"
+    },
+    {
+        "name": "serratedspear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "serratedspear"
+    },
+    {
+        "name": "witchlockloincloth",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "witchlockloincloth"
+    },
+    {
+        "name": "progressiveanycape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressiveanycape"
+    },
+    {
+        "name": "nokketcloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nokketcloak"
+    },
+    {
+        "name": "festivetrousers",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "festivetrousers"
+    },
+    {
+        "name": "bolstervialpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bolstervialpack"
+    },
+    {
+        "name": "minchroomjuicepack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "minchroomjuicepack"
+    },
+    {
+        "name": "slimekchest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekchest"
+    },
+    {
+        "name": "geistlordeye",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistlordeye"
+    },
+    {
+        "name": "progressivemysticweapon",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivemysticweapon"
+    },
+    {
+        "name": "amberitebreastplate",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberitebreastplate"
+    },
+    {
+        "name": "denseore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "denseore"
+    },
+    {
+        "name": "valorring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "valorring"
+    },
+    {
+        "name": "poltergeistscythe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "poltergeistscythe"
+    },
+    {
+        "name": "progressivefighterchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivefighterchestpiece"
+    },
+    {
+        "name": "mercenaryvestment",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mercenaryvestment"
+    },
+    {
+        "name": "acolytehood",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "acolytehood"
+    },
+    {
+        "name": "fishinhat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fishinhat"
+    },
+    {
+        "name": "slimekleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekleggings"
+    },
+    {
+        "name": "follycannon",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "follycannon"
+    },
+    {
+        "name": "progressivebanditchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivebanditchestpiece"
+    },
+    {
+        "name": "fortifiedvestment",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fortifiedvestment"
+    },
+    {
+        "name": "stamstar",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "stamstar"
+    },
+    {
+        "name": "orbosring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orbosring"
+    },
+    {
+        "name": "runickatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "runickatars"
+    },
+    {
+        "name": "ragespear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ragespear"
+    },
+    {
+        "name": "mekboarspear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mekboarspear"
+    },
+    {
+        "name": "cryptbuckler",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptbuckler"
+    },
+    {
+        "name": "sanctumcatacombslvl2portal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sanctumcatacombslvl2portal"
+    },
+    {
+        "name": "crowns(small)",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crowns(small)"
+    },
+    {
+        "name": "fishingrod",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fishingrod"
+    },
+    {
+        "name": "progressivetuulportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivetuulportal"
+    },
+    {
+        "name": "glyphgrifthalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "glyphgrifthalo"
+    },
+    {
+        "name": "crowns(medium)",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crowns(medium)"
+    },
+    {
+        "name": "progressivemystichelmet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivemystichelmet"
+    },
+    {
+        "name": "progressiveanyleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressiveanyleggings"
+    },
+    {
+        "name": "sagecallercape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sagecallercape"
+    },
+    {
+        "name": "agilitypotionpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "agilitypotionpack"
+    },
+    {
+        "name": "cryptbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptbow"
+    },
+    {
+        "name": "slimekears",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekears"
+    },
+    {
+        "name": "tomeoflesserexperience",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tomeoflesserexperience"
+    },
+    {
+        "name": "gildedsword",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gildedsword"
+    },
+    {
+        "name": "bularrfortressportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bularrfortressportal"
+    },
+    {
+        "name": "tomeofunlearning",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tomeofunlearning"
+    },
+    {
+        "name": "roudoncape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "roudoncape"
+    },
+    {
+        "name": "carrotcakepack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "carrotcakepack"
+    },
+    {
+        "name": "nethercrypttabard",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nethercrypttabard"
+    },
+    {
+        "name": "necroroyalbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "necroroyalbow"
+    },
+    {
+        "name": "tomeofnaivety",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tomeofnaivety"
+    },
+    {
+        "name": "demicryptbuckler",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "demicryptbuckler"
+    },
+    {
+        "name": "marrowbauble",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "marrowbauble"
+    },
+    {
+        "name": "pearlpondring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "pearlpondring"
+    },
+    {
+        "name": "regenvialpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "regenvialpack"
+    },
+    {
+        "name": "apprenticerobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "apprenticerobe"
+    },
+    {
+        "name": "nobleshirt",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nobleshirt"
+    },
+    {
+        "name": "sapphiteingot",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphiteingot"
+    },
+    {
+        "name": "reapergi",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "reapergi"
+    },
+    {
+        "name": "slimekcore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekcore"
+    },
+    {
+        "name": "mithrilshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilshield"
+    },
+    {
+        "name": "amberitesword",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberitesword"
+    },
+    {
+        "name": "reapsowpants",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "reapsowpants"
+    },
+    {
+        "name": "stonegreatblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "stonegreatblade"
+    },
+    {
+        "name": "wizladrobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wizladrobe"
+    },
+    {
+        "name": "journeymanspectacles",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "journeymanspectacles"
+    },
+    {
+        "name": "sapphiteguard",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphiteguard"
+    },
+    {
+        "name": "journeymanvest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "journeymanvest"
+    },
+    {
+        "name": "fenderleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fenderleggings"
+    },
+    {
+        "name": "boomboarhead",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "boomboarhead"
+    },
+    {
+        "name": "firebreathblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "firebreathblade"
+    },
+    {
+        "name": "aquamuchroomcap",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "aquamuchroomcap"
+    },
+    {
+        "name": "necroroyalhalberd",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "necroroyalhalberd"
+    },
+    {
+        "name": "direhelm",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "direhelm"
+    },
+    {
+        "name": "daemonshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "daemonshield"
+    },
+    {
+        "name": "tophat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tophat"
+    },
+    {
+        "name": "guardelhelm",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "guardelhelm"
+    },
+    {
+        "name": "sapphireweavering",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphireweavering"
+    },
+    {
+        "name": "aquapetalstaff",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "aquapetalstaff"
+    },
+    {
+        "name": "warboaraxe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warboaraxe"
+    },
+    {
+        "name": "irisshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "irisshield"
+    },
+    {
+        "name": "cryotribespear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryotribespear"
+    },
+    {
+        "name": "mithrilbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilbow"
+    },
+    {
+        "name": "monolithchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "monolithchestpiece"
+    },
+    {
+        "name": "divanecklace",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "divanecklace"
+    },
+    {
+        "name": "witchwizardgarterbelt",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "witchwizardgarterbelt"
+    },
+    {
+        "name": "focusiglasses",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "focusiglasses"
+    },
+    {
+        "name": "deathknighthelm",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "deathknighthelm"
+    },
+    {
+        "name": "vileblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vileblade"
+    },
+    {
+        "name": "progressivebanditleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivebanditleggings"
+    },
+    {
+        "name": "druidicrobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "druidicrobe"
+    },
+    {
+        "name": "nogradsamulet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nogradsamulet"
+    },
+    {
+        "name": "wornrobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wornrobe"
+    },
+    {
+        "name": "rustwiseshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rustwiseshield"
+    },
+    {
+        "name": "cryptsingekatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptsingekatars"
+    },
+    {
+        "name": "mithrilsword",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilsword"
+    },
+    {
+        "name": "amberitehalberd",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberitehalberd"
+    },
+    {
+        "name": "ironbell",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironbell"
+    },
+    {
+        "name": "mekboarhead",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mekboarhead"
+    },
+    {
+        "name": "progressivesanctumportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivesanctumportal"
+    },
+    {
+        "name": "divacrown",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "divacrown"
+    },
+    {
+        "name": "flamepetalstaff",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "flamepetalstaff"
+    },
+    {
+        "name": "bigwan",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bigwan"
+    },
+    {
+        "name": "demicrypthalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "demicrypthalo"
+    },
+    {
+        "name": "cryptpounder",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptpounder"
+    },
+    {
+        "name": "crowns(huge)",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crowns(huge)"
+    },
+    {
+        "name": "warboarhead",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warboarhead"
+    },
+    {
+        "name": "sapphitekatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphitekatars"
+    },
+    {
+        "name": "nulversacape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nulversacape"
+    },
+    {
+        "name": "magiflowerpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magiflowerpack"
+    },
+    {
+        "name": "cryocane",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryocane"
+    },
+    {
+        "name": "vinethorn",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vinethorn"
+    },
+    {
+        "name": "cobbleragecloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cobbleragecloak"
+    },
+    {
+        "name": "ghostlytabard",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ghostlytabard"
+    },
+    {
+        "name": "bitteringkatfish",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bitteringkatfish"
+    },
+    {
+        "name": "greenlipstick",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "greenlipstick"
+    },
+    {
+        "name": "warriorchest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "warriorchest"
+    },
+    {
+        "name": "smilingwrellfish",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "smilingwrellfish"
+    },
+    {
+        "name": "earthbindtabard",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "earthbindtabard"
+    },
+    {
+        "name": "geistlordclaws",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistlordclaws"
+    },
+    {
+        "name": "fluxfern",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fluxfern"
+    },
+    {
+        "name": "crescentgrovelvl1portal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crescentgrovelvl1portal"
+    },
+    {
+        "name": "knightguardhalo",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "knightguardhalo"
+    },
+    {
+        "name": "sugeel",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sugeel"
+    },
+    {
+        "name": "bunhostgarb",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bunhostgarb"
+    },
+    {
+        "name": "bunjarpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bunjarpack"
+    },
+    {
+        "name": "ryzergreataxe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ryzergreataxe"
+    },
+    {
+        "name": "demicryptbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "demicryptbow"
+    },
+    {
+        "name": "ironaxehammer",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironaxehammer"
+    },
+    {
+        "name": "sageclothtop",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sageclothtop"
+    },
+    {
+        "name": "wizardhat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wizardhat"
+    },
+    {
+        "name": "chainmailguard",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "chainmailguard"
+    },
+    {
+        "name": "mightstone",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mightstone"
+    },
+    {
+        "name": "crescentroadportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crescentroadportal"
+    },
+    {
+        "name": "executionerleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "executionerleggings"
+    },
+    {
+        "name": "progressivebanditweapon",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivebanditweapon"
+    },
+    {
+        "name": "progressivemysticleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivemysticleggings"
+    },
+    {
+        "name": "rummokbladerings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rummokbladerings"
+    },
+    {
+        "name": "minigeistscythe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "minigeistscythe"
+    },
+    {
+        "name": "slimewovencloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimewovencloak"
+    },
+    {
+        "name": "carbunclehat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "carbunclehat"
+    },
+    {
+        "name": "orefindervest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orefindervest"
+    },
+    {
+        "name": "torrentiuslongbow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "torrentiuslongbow"
+    },
+    {
+        "name": "witchlockrobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "witchlockrobe"
+    },
+    {
+        "name": "leathercap",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "leathercap"
+    },
+    {
+        "name": "rageboarhead",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rageboarhead"
+    },
+    {
+        "name": "effoldterraceportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "effoldterraceportal"
+    },
+    {
+        "name": "kinggreaves",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "kinggreaves"
+    },
+    {
+        "name": "ghostlylegwraps",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ghostlylegwraps"
+    },
+    {
+        "name": "ironcluster",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironcluster"
+    },
+    {
+        "name": "wisdompotionpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wisdompotionpack"
+    },
+    {
+        "name": "magistratecirclet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "magistratecirclet"
+    },
+    {
+        "name": "silkenloincloth",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "silkenloincloth"
+    },
+    {
+        "name": "ironspear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironspear"
+    },
+    {
+        "name": "earthwokenring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "earthwokenring"
+    },
+    {
+        "name": "lordbreastplate",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lordbreastplate"
+    },
+    {
+        "name": "demicryptbauble",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "demicryptbauble"
+    },
+    {
+        "name": "denseshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "denseshield"
+    },
+    {
+        "name": "slimekaxehammer",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekaxehammer"
+    },
+    {
+        "name": "mekspear",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mekspear"
+    },
+    {
+        "name": "maweye",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "maweye"
+    },
+    {
+        "name": "geistlordband",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistlordband"
+    },
+    {
+        "name": "slimecrustchest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimecrustchest"
+    },
+    {
+        "name": "mekspikebow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mekspikebow"
+    },
+    {
+        "name": "ironshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironshield"
+    },
+    {
+        "name": "irisunshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "irisunshield"
+    },
+    {
+        "name": "illusionstone",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "illusionstone"
+    },
+    {
+        "name": "theonering",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "theonering"
+    },
+    {
+        "name": "femurclub",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "femurclub"
+    },
+    {
+        "name": "jestercastmemory",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "jestercastmemory"
+    },
+    {
+        "name": "slabtonshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slabtonshield"
+    },
+    {
+        "name": "regazuulcape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "regazuulcape"
+    },
+    {
+        "name": "splitbarkscepter",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "splitbarkscepter"
+    },
+    {
+        "name": "burnrose",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "burnrose"
+    },
+    {
+        "name": "valdureffigy",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "valdureffigy"
+    },
+    {
+        "name": "rock",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rock"
+    },
+    {
+        "name": "menacebow",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "menacebow"
+    },
+    {
+        "name": "oldboot",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "oldboot"
+    },
+    {
+        "name": "firebreathgland",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "firebreathgland"
+    },
+    {
+        "name": "slimecrustblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimecrustblade"
+    },
+    {
+        "name": "cozycloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cozycloak"
+    },
+    {
+        "name": "slimekeye",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekeye"
+    },
+    {
+        "name": "slimekshivs",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekshivs"
+    },
+    {
+        "name": "sleepersrobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sleepersrobe"
+    },
+    {
+        "name": "stridebondpants",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "stridebondpants"
+    },
+    {
+        "name": "mouthbittertooth",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mouthbittertooth"
+    },
+    {
+        "name": "initiatecloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "initiatecloak"
+    },
+    {
+        "name": "bunbagpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bunbagpack"
+    },
+    {
+        "name": "omenshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "omenshield"
+    },
+    {
+        "name": "gemveilraiment",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gemveilraiment"
+    },
+    {
+        "name": "coal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coal"
+    },
+    {
+        "name": "serratedknuckles",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "serratedknuckles"
+    },
+    {
+        "name": "slimedivaears",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimedivaears"
+    },
+    {
+        "name": "pyrecane",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "pyrecane"
+    },
+    {
+        "name": "journeymanshorts",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "journeymanshorts"
+    },
+    {
+        "name": "pickaxe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "pickaxe"
+    },
+    {
+        "name": "jadetroutring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "jadetroutring"
+    },
+    {
+        "name": "demicryptblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "demicryptblade"
+    },
+    {
+        "name": "tomeofexperience",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tomeofexperience"
+    },
+    {
+        "name": "meshlinkcape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "meshlinkcape"
+    },
+    {
+        "name": "chainscalechest",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "chainscalechest"
+    },
+    {
+        "name": "temrakbritches",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "temrakbritches"
+    },
+    {
+        "name": "edonspendant",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "edonspendant"
+    },
+    {
+        "name": "cryptcallbell",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cryptcallbell"
+    },
+    {
+        "name": "deathknightruneblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "deathknightruneblade"
+    },
+    {
+        "name": "reaperleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "reaperleggings"
+    },
+    {
+        "name": "wizladhood",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wizladhood"
+    },
+    {
+        "name": "redversacape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "redversacape"
+    },
+    {
+        "name": "sageclothshorts",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sageclothshorts"
+    },
+    {
+        "name": "sapphiteore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphiteore"
+    },
+    {
+        "name": "ghostdust",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ghostdust"
+    },
+    {
+        "name": "windcorebadge",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "windcorebadge"
+    },
+    {
+        "name": "ironchestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironchestpiece"
+    },
+    {
+        "name": "rigorbuckler",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rigorbuckler"
+    },
+    {
+        "name": "mithrilscepter",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilscepter"
+    },
+    {
+        "name": "experiencebond",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "experiencebond"
+    },
+    {
+        "name": "ornamentedbattlerobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ornamentedbattlerobe"
+    },
+    {
+        "name": "wizwand",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wizwand"
+    },
+    {
+        "name": "dawnmace",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "dawnmace"
+    },
+    {
+        "name": "oldring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "oldring"
+    },
+    {
+        "name": "tuulvalleyportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tuulvalleyportal"
+    },
+    {
+        "name": "golemfistkatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "golemfistkatars"
+    },
+    {
+        "name": "amberiteleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberiteleggings"
+    },
+    {
+        "name": "emeraldfocusring",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "emeraldfocusring"
+    },
+    {
+        "name": "coldgeistbadge",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "coldgeistbadge"
+    },
+    {
+        "name": "geistscythe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistscythe"
+    },
+    {
+        "name": "tuulenclaveportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tuulenclaveportal"
+    },
+    {
+        "name": "nethercryptshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nethercryptshield"
+    },
+    {
+        "name": "roudonrobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "roudonrobe"
+    },
+    {
+        "name": "densechestpiece",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "densechestpiece"
+    },
+    {
+        "name": "splitbarkclub",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "splitbarkclub"
+    },
+    {
+        "name": "gemveilleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gemveilleggings"
+    },
+    {
+        "name": "ritualistgarb",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ritualistgarb"
+    },
+    {
+        "name": "barknaughtface",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "barknaughtface"
+    },
+    {
+        "name": "amberiteore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberiteore"
+    },
+    {
+        "name": "mithrilgreatsword",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mithrilgreatsword"
+    },
+    {
+        "name": "deathgelcore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "deathgelcore"
+    },
+    {
+        "name": "festivecoat",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "festivecoat"
+    },
+    {
+        "name": "ritualiststraps",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ritualiststraps"
+    },
+    {
+        "name": "boarustorment",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "boarustorment"
+    },
+    {
+        "name": "starlightgem",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "starlightgem"
+    },
+    {
+        "name": "silkentop",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "silkentop"
+    },
+    {
+        "name": "necromancerhood",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "necromancerhood"
+    },
+    {
+        "name": "tatteredbattlerobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tatteredbattlerobe"
+    },
+    {
+        "name": "bolsterpotionpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "bolsterpotionpack"
+    },
+    {
+        "name": "crescentkeepportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crescentkeepportal"
+    },
+    {
+        "name": "sapphitescepter",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "sapphitescepter"
+    },
+    {
+        "name": "moutheye",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "moutheye"
+    },
+    {
+        "name": "windtailfish",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "windtailfish"
+    },
+    {
+        "name": "fuguefallduster",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fuguefallduster"
+    },
+    {
+        "name": "skywrilltabard",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "skywrilltabard"
+    },
+    {
+        "name": "slimecrustleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimecrustleggings"
+    },
+    {
+        "name": "slimecrustkatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimecrustkatars"
+    },
+    {
+        "name": "hellsludgeshivs",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "hellsludgeshivs"
+    },
+    {
+        "name": "necrocaustics",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "necrocaustics"
+    },
+    {
+        "name": "progressiveanyhelmet",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressiveanyhelmet"
+    },
+    {
+        "name": "agilityears",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "agilityears"
+    },
+    {
+        "name": "carbunclefoot",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "carbunclefoot"
+    },
+    {
+        "name": "aeropants",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "aeropants"
+    },
+    {
+        "name": "tessellateddrive",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "tessellateddrive"
+    },
+    {
+        "name": "noblepants",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "noblepants"
+    },
+    {
+        "name": "golemgem",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "golemgem"
+    },
+    {
+        "name": "lordgreaves",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "lordgreaves"
+    },
+    {
+        "name": "nethercryptblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nethercryptblade"
+    },
+    {
+        "name": "progressivefighterleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "progressivefighterleggings"
+    },
+    {
+        "name": "duelistgarb",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "duelistgarb"
+    },
+    {
+        "name": "ruggedcloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ruggedcloak"
+    },
+    {
+        "name": "crowns(large)",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crowns(large)"
+    },
+    {
+        "name": "ironkatars",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ironkatars"
+    },
+    {
+        "name": "valdurblade",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "valdurblade"
+    },
+    {
+        "name": "boarushelm",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "boarushelm"
+    },
+    {
+        "name": "denseingot",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "denseingot"
+    },
+    {
+        "name": "geistlordbadge",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "geistlordbadge"
+    },
+    {
+        "name": "carbunclerobe",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "carbunclerobe"
+    },
+    {
+        "name": "wisdomvialpack",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wisdomvialpack"
+    },
+    {
+        "name": "fluxcloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fluxcloak"
+    },
+    {
+        "name": "nethercryptcloak",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "nethercryptcloak"
+    },
+    {
+        "name": "mercenaryleggings",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mercenaryleggings"
+    },
+    {
+        "name": "luvoragardenportal",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "luvoragardenportal"
+    },
+    {
+        "name": "golemcore",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "golemcore"
+    },
+    {
+        "name": "amberiteboomstick",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "amberiteboomstick"
+    },
+    {
+        "name": "greenversacape",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "greenversacape"
+    },
+    {
+        "name": "slimekshield",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "slimekshield"
+    },
+    {
+        "name": "update",
+        "type": "toggle",
+        "img": "",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "update"
+    }
 ]
