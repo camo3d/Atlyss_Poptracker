@@ -11,11 +11,5 @@
     "location_size": 8,
     "location_border_thickness": 2,
     "img": "images/maps/Sanctum_Map.png"
-  },
-  {
-    "name": "archwoodPass",
-    "location_size": 48,
-    "location_border_thickness": 4,
-    "img": "images/maps/Arcwood_Pass_Map.png"
   }
 ]

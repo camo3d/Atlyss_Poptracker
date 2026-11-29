@@ -95,14 +95,14 @@
         "overlay_align": "right",
         "codes": "nulrokmace"
     },
-    {
+/*     {
         "name": "sanctumcatacombslvl3portal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "sanctumcatacombslvl3portal"
-    },
+    }, */
     {
         "name": "sinnerbardiche",
         "type": "toggle",
@@ -263,14 +263,14 @@
         "overlay_align": "right",
         "codes": "frostbiteclaws"
     },
-    {
+/*     {
         "name": "sanctumcatacombslvl1portal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "sanctumcatacombslvl1portal"
-    },
+    }, */
     {
         "name": "raggedshirt",
         "type": "toggle",
@@ -351,14 +351,14 @@
         "overlay_align": "right",
         "codes": "executionervestment"
     },
-    {
+/*     {
         "name": "crescentgrovelvl2portal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "crescentgrovelvl2portal"
-    },
+    }, */
     {
         "name": "vampiriccoat",
         "type": "toggle",
@@ -631,14 +631,14 @@
         "overlay_align": "right",
         "codes": "petrifiedbow"
     },
-    {
+/*     {
         "name": "arcwoodpassportal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "arcwoodpassportal"
-    },
+    }, */
     {
         "name": "magitekburstgun",
         "type": "toggle",
@@ -1119,14 +1119,14 @@
         "overlay_align": "right",
         "codes": "rudeblade"
     },
-    {
+/*     {
         "name": "outersanctumportal",
         "type": "toggle",
-        "img": "",
+        "img": "images/items/outersanctumportal.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "outersanctumportal"
-    },
+    }, */
     {
         "name": "spookygarment",
         "type": "toggle",
@@ -1503,14 +1503,14 @@
         "overlay_align": "right",
         "codes": "cryptbuckler"
     },
-    {
+/*     {
         "name": "sanctumcatacombslvl2portal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "sanctumcatacombslvl2portal"
-    },
+    }, */
     {
         "name": "crowns(small)",
         "type": "toggle",
@@ -2057,11 +2057,65 @@
     },
     {
         "name": "progressivesanctumportal",
-        "type": "toggle",
-        "img": "",
-        "initial_active_state": false,
+        "type": "progressive",
         "overlay_align": "right",
-        "codes": "progressivesanctumportal"
+        "stages": [
+            {
+                "name": "outersanctumportal",
+                "img": "",
+                "codes": "outersanctumportal"
+            },
+            {
+                "name": "arcwoodpassportal",
+                "img": "",
+                "codes": "arcwoodpassportal"
+            },
+            {
+                "name": "sanctumcatacombslvl1portal",
+                "img": "",
+                "codes": "sanctumcatacombslvl1portal"
+            },
+            {
+                "name": "sanctumcatacombslvl2portal",
+                "img": "",
+                "codes": "sanctumcatacombslvl2portal"
+            },
+            {
+                "name": "sanctumcatacombslvl3portal",
+                "img": "",
+                "codes": "sanctumcatacombslvl3portal"
+            },
+            {
+                "name": "effoldterraceportal",
+                "img": "",
+                "codes": "effoldterraceportal"
+            },
+            {
+                "name": "crescentroadportal",
+                "img": "",
+                "codes": "crescentroadportal"
+            },
+            {
+                "name": "luvoragardenportal",
+                "img": "",
+                "codes": "luvoragardenportal"
+            },
+            {
+                "name": "crescentkeepportal",
+                "img": "",
+                "codes": "crescentkeepportal"
+            },
+            {
+                "name": "crescentgrovelvl1portal",
+                "img": "",
+                "codes": "crescentgrovelvl1portal"
+            },
+            {
+                "name": "crescentgrovelvl2portal",
+                "img": "",
+                "codes": "crescentgrovelvl2portal"
+            }
+        ]
     },
     {
         "name": "divacrown",
@@ -2231,14 +2285,14 @@
         "overlay_align": "right",
         "codes": "fluxfern"
     },
-    {
+    /* {
         "name": "crescentgrovelvl1portal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "crescentgrovelvl1portal"
-    },
+    }, */
     {
         "name": "knightguardhalo",
         "type": "toggle",
@@ -2327,14 +2381,14 @@
         "overlay_align": "right",
         "codes": "mightstone"
     },
-    {
+/*     {
         "name": "crescentroadportal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "crescentroadportal"
-    },
+    }, */
     {
         "name": "executionerleggings",
         "type": "toggle",
@@ -2431,14 +2485,14 @@
         "overlay_align": "right",
         "codes": "rageboarhead"
     },
-    {
+/*     {
         "name": "effoldterraceportal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "effoldterraceportal"
-    },
+    }, */
     {
         "name": "kinggreaves",
         "type": "toggle",
@@ -3223,14 +3277,14 @@
         "overlay_align": "right",
         "codes": "bolsterpotionpack"
     },
-    {
+/*     {
         "name": "crescentkeepportal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "crescentkeepportal"
-    },
+    }, */
     {
         "name": "sapphitescepter",
         "type": "toggle",
@@ -3487,14 +3541,14 @@
         "overlay_align": "right",
         "codes": "mercenaryleggings"
     },
-    {
+/*     {
         "name": "luvoragardenportal",
         "type": "toggle",
         "img": "",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "luvoragardenportal"
-    },
+    }, */
     {
         "name": "golemcore",
         "type": "toggle",

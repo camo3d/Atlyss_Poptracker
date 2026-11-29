@@ -3,6 +3,7 @@
     "name": "Overworld",
     "access_rules":[],
     "children": [
+      // Locations With Npc's
       {
         "name": "Sanctum",
         "access_rules":[],
@@ -313,11 +314,6 @@
             "access_rules":[],
             "sections": [
               {
-                "name": "Fishing Rod",
-                "chest_unopened_img": "/images/items/Shop.png",
-                "access_rules":[]
-              },
-              {
                 "name": "Shop Item 1",
                 "chest_unopened_img": "/images/items/Shop.png",
                 "access_rules":[]
@@ -443,11 +439,6 @@
                 "access_rules":[]
               },
               {
-                "name": "",
-                "chest_unopened_img": "/images/items/Quest.png",
-                "access_rules":[]
-              },
-              {
                 "name": "Cleansing the Grove",
                 "chest_unopened_img": "/images/items/Quest.png",
                 "access_rules":[]
@@ -477,12 +468,53 @@
               "y": 400
               }
             ]
+          },
+          {
+            "name": "Mad Statue",
+            "access_rules":[],
+            "sections": [
+              {
+                "name": "Shop Item 1",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 2",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 3",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 4",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              },
+              {
+                "name": "Shop Item 5",
+                "chest_unopened_img": "/images/items/Shop.png",
+                "access_rules":[]
+              }
+            ],
+            "map_locations": [
+              {
+              "map": "sanctum",
+              "border_strength": 2,
+              "shape": "rect",
+              "x": 140,
+              "y": 110
+              }
+            ]
           }
         ]
       },
+      // Overworld Portal Unlocks
       {
         "name": "Outer Sanctum",
-        "access_rules":[],
+        "access_rules":["outersanctumportal"],
         "sections": [
           {
             "name": "Outer Sanctum Portal"
@@ -494,6 +526,78 @@
           "shape": "diamond",
           "x": 1255,
           "y": 1070
+          }
+        ]
+      },
+      {
+        "name": "Effold Terrace",
+        "access_rules":["outersanctumportal,effoldterraceportal"],
+        "sections": [
+          {
+            "name": "Effold Terrace Portal"
+          }
+        ],
+        "map_locations": [
+          {
+          "map": "overworld",
+          "shape": "diamond",
+          "x": 1080,
+          "y": 1190
+          }
+        ]
+      },
+      {
+        "name": "Archwood Pass",
+        "access_rules":["outersanctumportal,arcwoodpassportal"],
+        "sections": [
+          {
+            "name": "Archwood Pass Portal"
+          }
+        ],
+        "map_locations": [
+          {
+          "map": "overworld",
+          "shape": "diamond",
+          "x": 1085,
+          "y": 875
+          }
+        ]
+      },
+      {
+        "name": "Tuul Valley",
+        "access_rules":["outersanctumportal,tuulvalleyportal"],
+        "sections": [
+          {
+            "name": "Tuul Valley Portal"
+          }
+        ],
+        "map_locations": [
+          {
+          "map": "overworld",
+          "shape": "diamond",
+          "x": 1375,
+          "y": 880
+          }
+        ]
+      },
+      {
+        "name": "Sanctum Catacombs",
+        "access_rules":[
+          "outersanctumportal,arcwoodpassportal,sanctumcatacombslvl1portal",
+          "outersanctumportal,arcwoodpassportal,sanctumcatacombslvl2portal",
+          "outersanctumportal,arcwoodpassportal,sanctumcatacombslvl3portal"
+        ],
+        "sections": [
+          {
+            "name": "Sanctum Catacombs Dungeon"
+          }
+        ],
+        "map_locations": [
+          {
+          "map": "overworld",
+          "shape": "triangle",
+          "x": 1090,
+          "y": 770
           }
         ]
       }

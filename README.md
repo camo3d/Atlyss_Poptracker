@@ -1,8 +1,8 @@
 # Poptracker for Atlyss
 
-Currently incomplete. V.02
+Currently incomplete. V.03
 
-[Atlyss Steam Page](https://store.steampowered.com/app/2768430/ATLYSS/)
+[Atlyss Steam Page](https://store.steampowered.com/app/2768430/ATLYSS/) | 
 [Atlyss Achapelago](https://github.com/Blitz0070/ATLYSS-Archipelago)
 
 ## Installation
@@ -18,11 +18,11 @@ Still having trouble realizing your pack and looking for help or just want more 
 
 ## To Do
     - Progression
-    Outer Sanctum
-        Effold Terrace
-        Archwood Pass
-            Sanctum Catacombs (Dungeon)
-                Dungeon Level 1-3
+    ✓ Outer Sanctum
+        ✓ Effold Terrace
+        ✓ Archwood Pass
+            ✓ Sanctum Catacombs (Dungeon)
+                ✓ Dungeon Level 1-3
             Crecent Road
                 Luvora Garden
                 Crecent Keep
@@ -31,11 +31,12 @@ Still having trouble realizing your pack and looking for help or just want more 
                     Gale of the Moon
                         Wall of the Stars
                             Trial of the Stars
-        Tuul Valley
+        ✓ Tuul Valley
             Tuul Enclave
                 Bularr Fortress
 
     - Critical Items
+    Fishing Rod
     Pickaxe
     Illusion Stone
     Experience Bond
@@ -47,6 +48,7 @@ Still having trouble realizing your pack and looking for help or just want more 
     ["Rattlecage Rage", "Arcwood Pass"],
     ["Consumed Madness", "Arcwood Pass"],
     ["Eradicating the Undead", "Arcwood Pass"],
+
     ["Reviling the Rageboars", "Bularr Fortress"],
     ["Gatling Galius", "Bularr Fortress"],
     ["Reviling more Rageboars", "Bularr Fortress"],
@@ -112,6 +114,6 @@ Still having trouble realizing your pack and looking for help or just want more 
     ["Valdur", "Crescent Grove lvl 2"],
     ["Galius", "Bularr Fortress"]
 
-    - Setup Autotracking
-    
+    - Figure out how Auto-sync works
+
 ## License
